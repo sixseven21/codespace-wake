@@ -1,0 +1,26 @@
+[functions]
+  directory = "netlify/functions"
+
+[[redirects]]
+  from = "/sub"
+  to = "/.netlify/functions/wake?route=sub"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/status"
+  to = "/.netlify/functions/wake?route=status"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/stop"
+  to = "/.netlify/functions/wake?route=stop"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/"
+  to = "/.netlify/functions/wake?route=home"
+  status = 200
+  force = true
