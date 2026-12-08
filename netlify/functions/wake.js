@@ -61,7 +61,7 @@ async function ensureStarted() {
   const st = await gh(base());
   if (!st.ok) return false;
   if (st.data.state === "Available") {
-    gh(`${base()}/ports/8080/visibility`, "POST", { visibility: "public" });
+    await gh(`${base()}/ports/8080/visibility`, "POST", { visibility: "public" });
     return true;
   }
   const r = await gh(`${base()}/start`, "POST");
